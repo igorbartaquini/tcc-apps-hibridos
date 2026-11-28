@@ -19,7 +19,7 @@ processamento e disco da máquina do usuário final.
 | Sistemas | Windows 11 (build 26200) e Ubuntu, na mesma máquina física em boot duplo |
 | Hardware | Intel Core i5-7200U, 16 GB de RAM |
 | Execuções válidas | 132 |
-| Observações | 83.160, uma por segundo |
+| Observações | 83.160 |
 | Aplicativos | Outlook, Slack e Discord |
 
 O desenho é **pareado**: toda comparação entre camadas ocorre dentro do mesmo produto.
